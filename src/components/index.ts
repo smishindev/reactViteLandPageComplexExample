@@ -1,0 +1,9 @@
+export { default as Navbar } from './Navbar';
+export { default as HeroSection } from './HeroSection';
+export { default as SkillsSection } from './SkillsSection';
+export { default as PortfolioSection } from './PortfolioSection';
+export { default as ExperienceTimeline } from './ExperienceTimeline';
+export { default as StatsSection } from './StatsSection';
+export { default as TestimonialsSection } from './TestimonialsSection';
+export { default as ContactSection } from './ContactSection';
+export { default as Footer } from './Footer';
